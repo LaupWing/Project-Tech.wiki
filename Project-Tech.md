@@ -14,7 +14,10 @@ Tinder has its signup and login both on their homepage located. If a user clicks
 * Signup and Login is the same Popup
 * Big Image of happy people on the background
 * Colored overlay on background image
+
+_**Home Screen**_
 ![tinder homescreen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder.png?raw=true)
+_**Signup/Login**_
 ![Tinder signup/login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder2.png?raw=true)
 ### Lexa
 Lexa also has an popup styled login page. But the Signup was diffrent, in the signup page you sign up by answering questions by this so called coach. When you finish a question you are able go to the next question. I like this way of signing up because it doesnt feel like a chore because it is a washing list of questions.
@@ -23,12 +26,24 @@ Lexa also has an popup styled login page. But the Signup was diffrent, in the si
 * Questions instead of an basic form for signup
 * Signup is splitted up multiple parts so it doesnt feel like an chore
 * Progression bar in the signup
+
+_**Home Screen**_
 ![Home screen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa.png?raw=true)
+_**Login Screen**_
 ![Login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa2.png?raw=true)
+_**Sign up with progression bar**_
 ![Sign up](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa3.png?raw=true)
 ### Relatieplanet
 On the website of Relatieplanet you have multiple buttons and call to action where you can either signup or login. On the home page you have a small card which asks you immediatly for your preference in a partner. Like gender and age. In the top navigation you have an button with loggin and and signup up. 
 When you click on login you got a screen with a login and a signup form. When you only click on the signup button you land on a mainly signup page.
+#### Findings of Relatieplanet
+* Colors like red and pink
+* Multiple signup possibilities on homescreen
+* Login and signup on the same page
+
+_**Home Screen**_
 ![Home page](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet.png?raw=true)
+_**Login Screen**_
 ![Login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet2.png?raw=true)
+_**Singup Screen**_
 ![Signup](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet3.png?raw=true)
