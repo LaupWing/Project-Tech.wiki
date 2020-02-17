@@ -6,3 +6,4 @@ For this project i have chosen the following Job Story:
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
 
 ## Week 1
+In the first week i did some research for how other websites did their signup/login pages. 
