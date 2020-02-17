@@ -7,3 +7,7 @@ For this project i have chosen the following Job Story:
 
 ## Week 1
 In the first week i did some research for how other websites did their signup/login pages. 
+### Tinder
+Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
+![tinder homescreen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder.png?raw=true)
+![Tinder signup/login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder2.png?raw=true)
