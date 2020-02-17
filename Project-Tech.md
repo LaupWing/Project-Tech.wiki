@@ -26,5 +26,9 @@ Lexa also has an popup styled login page. But the Signup was diffrent, in the si
 ![Home screen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa.png?raw=true)
 ![Login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa2.png?raw=true)
 ![Sign up](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa3.png?raw=true)
-
-
+### Relatieplanet
+On the website of Relatieplanet you have multiple buttons and call to action where you can either signup or login. On the home page you have a small card which asks you immediatly for your preference in a partner. Like gender and age. In the top navigation you have an button with loggin and and signup up. 
+When you click on login you got a screen with a login and a signup form. When you only click on the signup button you land on a mainly signup page.
+![Home page](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet.png?raw=true)
+![Login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet2.png?raw=true)
+![Signup](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet3.png?raw=true)
