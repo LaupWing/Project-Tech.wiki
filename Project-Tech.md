@@ -9,5 +9,17 @@ For this project i have chosen the following Job Story:
 In the first week i did some research for how other websites did their signup/login pages. 
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
+#### Findings
+* Bright Colors like red, orange and purple
+* Signup and Login is the same Popup
+* Big Image of happy people on the background
+* Colored overlay on background image
 ![tinder homescreen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder.png?raw=true)
 ![Tinder signup/login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder2.png?raw=true)
+### Lexa
+Lexa also has an popup styled login page. But the Signup was diffrent, in the signup page you sign up by answering questions by this so called coach. When you finish a question you are able go to the next question. I like this way of signing up because it doesnt feel like a chore because it is a washing list of questions.
+![Home screen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa.png?raw=true)
+![Login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa2.png?raw=true)
+![Sign up](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa3.png?raw=true)
+
+
