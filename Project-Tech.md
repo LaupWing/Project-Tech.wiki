@@ -52,3 +52,7 @@ _**Singup Screen**_
 ### Sitemap
 Below you can see my sitemap of my part. As you can see the user enteres the url of the website and will navigate to either the signup/login or the homepage depending on the existence of JWT (JSON web token)
 ![Signup](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/sitemap.jpg?raw=true)
+### Wireflow
+In my part the user lands first on the login screen. If the use has an account he can login, otherwise he can click on the link below the form to switch to the signup page.
+The signup page has multiple layers to make the signing proces a bit easier on the brain.
+![Signup](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/wireflow.jpg?raw=true)
