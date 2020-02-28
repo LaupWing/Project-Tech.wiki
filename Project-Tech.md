@@ -47,3 +47,8 @@ _**Login Screen**_
 ![Login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet2.png?raw=true)
 _**Singup Screen**_
 ![Signup](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet3.png?raw=true)
+
+## First Drawnings
+### Sitemap
+Below you can see my sitemap of my part. As you can see the user enteres the url of the website and will navigate to either the signup/login or the homepage depending on the existence of JWT (JSON web token)
+![Signup](https://lh3.google.com/u/1/d/12fhOOL4CKSuDNCnv0B5Vr_NV_EiO3AwM=w1278-h1319)
