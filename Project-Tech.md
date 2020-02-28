@@ -51,4 +51,4 @@ _**Singup Screen**_
 ## First Drawnings
 ### Sitemap
 Below you can see my sitemap of my part. As you can see the user enteres the url of the website and will navigate to either the signup/login or the homepage depending on the existence of JWT (JSON web token)
-![Signup](https://lh3.googleusercontent.com/KXOIfs8XD_q_Aqe6VjG5tiUEYrLhy33AJU-bWgFoS1rbM62W3epF2zyKxjXvq9QT_bhEDQcYid_1_cafX8ylJtGi12aDOmpq1TkH_u4Z45RWiU3GTOveUW6usqEHWq8c_HYPL0kDxKHKbygHyhODit-3mo8huL-QeTQ_2cA80ey7xwQ7yKAx-2AzqT1eygWhbx7jKj9P9dGSndYpuBTZOH48Z6bYPWPaAUmsXmZVbLSjyfXqT2O3rYe7FlBwbnJEMwnn72Ap1u6OCs-xi9muSehlek7BIhm8ko12gvjhI_4gwFCvOZEaavDS5HliJsV0Ok7OzY15eRmsNyhoMO4508n5Dkq1BuLV4IvsYitEzTQ4E3x9-tZZGomx8yxJ3RUJRmBIiOmmrYRB6l53zqwzl3wjtCEcXOo6FedtJHFtlCSEGojPzwJf2amV4liTrC8rryfpzoVWh8iVTShc7phRyHZ3wnxY0RsUaadB-6P5m7zgagby8Af7qtGLG0qnJQK2nJ4SvZ6YOBWZ4ux2K3AzIkAIjObNr9RFNw_lVzEudt5q-cPzjKdwfUvDlvfGgGe1Mj1lRQ8JnnnwuuPhsI7mjGh8Dje8i6ORD01ibhJrEnlORC02DGYwJicppiIRV6PVoplUGS5nNC-BrmLEqDNLSTQzRxlATIhlbbj3cGNrSA500c-9IubW8nDdZb3a=w1278-h1319-ft)
+<iframe src="https://drive.google.com/file/d/12hcg9s7Jl1c0A-_LxUBDinF2YvCAJ9OO/preview" width="640" height="480"></iframe>
