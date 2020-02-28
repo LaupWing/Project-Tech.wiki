@@ -51,4 +51,4 @@ _**Singup Screen**_
 ## First Drawnings
 ### Sitemap
 Below you can see my sitemap of my part. As you can see the user enteres the url of the website and will navigate to either the signup/login or the homepage depending on the existence of JWT (JSON web token)
-<iframe src="https://drive.google.com/file/d/12hcg9s7Jl1c0A-_LxUBDinF2YvCAJ9OO/preview" width="640" height="480"></iframe>
+![Signup](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/sitemap.jpg?raw=true)
