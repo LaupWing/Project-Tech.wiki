@@ -5,8 +5,8 @@ In the first week i did some research for how other websites did their signup/lo
 * [Research](#research)
   * [Tinder](#tinder)
   * [Lexa](#lexa)
-  * [Relatieplanet)(#relatieplanet)
-  * [What i have learned after the research)[#what-i-have-learned-after-the-research]
+  * [Relatieplanet](#relatieplanet)
+  * [What i have learned after the research](#what-i-have-learned-after-the-research)
 * [First Drawnings](#first-drawnings)
   * [Sitemap](#sitemap)
   * [Wireflow](#wireflow)
