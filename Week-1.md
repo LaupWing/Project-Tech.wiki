@@ -1,6 +1,6 @@
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
 
-In the first week i did some research for how other websites did their signup/login pages. 
+In the first week i did some research for how other websites did their signup/login pages. And make some first drawnings.
 
 ## Table of contents
 * [Research](#research)
