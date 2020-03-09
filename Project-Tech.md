@@ -11,3 +11,5 @@ So my main focus of the dating website is the signing up and login page. If i go
 **Must Have:** Signup and Login
 
 **Should Have(would be nice):** Chat and matching
+
+So in my documation of each week you can mainly find documentation of the process of making the Signup and Login page, but there is an possiblity that i also document the matching and chat process (if i got the time for it)
