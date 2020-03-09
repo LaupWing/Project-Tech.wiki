@@ -34,9 +34,19 @@ My main goals for ux are:
 
 _**Login**_
 
-![login ux](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/login.png?raw=true)
 As you can see the login sceen is as basic as it can. Just login with email and password. If the user doesnt have an account he can click on the link below to be redirected to the signup page
+![login ux](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/login.png?raw=true)
 
+_**Signup**_
+
+The signup page is a bit more complex than the login. 
+In the signup page the input fields for signing up is devided in multiple parts.'
+1. Login info (email,password,confirmpassword)
+2. General info(name, gender, age)
+3. Profile Image(image)
+4. Preference (minAge, maxAge) in partner
+
+![login ux](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/signup.png?raw=true)
 
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
