@@ -42,6 +42,13 @@ _**Login Screen**_
 _**Singup Screen**_
 ![Signup](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/relatieplanet3.png?raw=true)
 
+### What i have learned after the research
+* Dating sites use mainly bright/colorful colors like purple red orange
+* Split up the signup in multiple steps for reducing stress when signing up
+* Progression bar for indication during signup
+* Popup when something goes wrong during sign up
+
+
 ## First Drawnings
 ### Sitemap
 Below you can see my sitemap of my part. As you can see the user enteres the url of the website and will navigate to either the signup/login or the homepage depending on the existence of JWT (JSON web token)
