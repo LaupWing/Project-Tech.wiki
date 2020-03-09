@@ -4,10 +4,8 @@ In week 2 i have made decisions which technologies i will use and the design u w
 
 ## Table of contents
 * [Design](#design)
-  * [Tinder](#tinder)
-  * [Lexa](#lexa)
-  * [Relatieplanet](#relatieplanet)
-  * [What i have learned after the research](#what-i-have-learned-after-the-research)
+  * [Color research](#color-research)
+  * [Ux](#ux)
 * [First Drawnings](#first-drawnings)
   * [Sitemap](#sitemap)
   * [Wireflow](#wireflow)
