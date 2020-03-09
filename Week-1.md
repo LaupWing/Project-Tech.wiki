@@ -7,7 +7,7 @@ In the first week i did some research for how other websites did their signup/lo
   * [Lexa](#lexa)
   * [Relatieplanet)(#relatieplanet)
   * [What i have learned after the research)[#what-i-have-learned-after-the-research]
-* [First Drawnings)(#first-drawnings)
+* [First Drawnings](#first-drawnings)
   * [Sitemap](#sitemap)
   * [Wireflow](#wireflow)
 
