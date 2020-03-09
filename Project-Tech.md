@@ -4,3 +4,9 @@ In this Wiki you can find my weekly progression of Project Tech. Each week has a
 For this project i have chosen the following Job Story:
 
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
+
+## My Tasks
+So my main focus of the dating website is the signing up and login page. If i got more time and/or motivation left to make something extra i will also make the matching and chat functional.
+
+**Must Have:** Signup and Login
+**Should Have(would be nice):** Chat and matching
