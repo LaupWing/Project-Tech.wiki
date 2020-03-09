@@ -1,3 +1,5 @@
+> When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
+
 In the first week i did some research for how other websites did their signup/login pages. 
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
