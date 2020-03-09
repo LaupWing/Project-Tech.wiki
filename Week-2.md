@@ -24,6 +24,20 @@ _**Gradient**_
 _**Colors**_
 ![colors](https://cdn.dribbble.com/users/240329/screenshots/2732464/attachments/554108/instagram-color-palette.jpg)
 
+### UX
+I have already done some ux research for the signup and login page during week 1, so i already had a ux design in mind when working on this. 
+
+My main goals for ux are:
+* Easy Signup by splitting up the signup proces
+* Indication of where the user is in his signup
+* Some help/info when the user has done something wrong durin signup
+
+_**Login**_
+
+![login ux](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/login.png?raw=true)
+As you can see the login sceen is as basic as it can. Just login with email and password. If the user doesnt have an account he can click on the link below to be redirected to the signup page
+
+
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
 #### Findings of tinder
