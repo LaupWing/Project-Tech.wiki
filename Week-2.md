@@ -1,9 +1,9 @@
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
 
-In the first week i did some research for how other websites did their signup/login pages. And make some first drawnings.
+In week 2 i have made decisions which technologies i will use and the design u will use for the final product.
 
 ## Table of contents
-* [Research](#research)
+* [Design](#design)
   * [Tinder](#tinder)
   * [Lexa](#lexa)
   * [Relatieplanet](#relatieplanet)
@@ -12,8 +12,14 @@ In the first week i did some research for how other websites did their signup/lo
   * [Sitemap](#sitemap)
   * [Wireflow](#wireflow)
 
-## Research
-Research of exisisting dating websites.
+## Design
+During the creation of my design i had the following guidelines in mind:
+* Bright Colors
+* Divide signup in multiple steps
+* A Clear indication where the user is in the signup
+### Color research
+
+I have chosen for the colors
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
 #### Findings of tinder
