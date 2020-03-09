@@ -50,8 +50,8 @@ During signup the user can see his/her progress in signing up by looking at the 
 
 **Note: the following is still under construction**
 
-If one field is completely done the hearht will be filly visible
-if one of the field is filled in incorrectly it will have a red-ish color
+* If one field is completely done the hearht will be filly visible
+* If one of the field is filled in incorrectly it will have a red-ish color
 ![login ux](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/signup.png?raw=true)
 
 ### Tinder
