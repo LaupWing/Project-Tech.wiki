@@ -8,7 +8,8 @@ In week 2 i have made decisions which technologies i will use and the design u w
   * [Ux](#ux)
 * [Live Review](#live-review)
 * [Technology Stack](#technology-stack)
-
+  * [Must Have](#must-have)
+  * [Should Have](#should-have)
 ## Design
 During the creation of my design i had the following guidelines in mind:
 * Bright Colors
