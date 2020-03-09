@@ -1,4 +1,3 @@
-## Week 1
 In the first week i did some research for how other websites did their signup/login pages. 
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
