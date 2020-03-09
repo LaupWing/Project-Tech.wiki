@@ -84,8 +84,3 @@ These technologies are use mainly for the Mathing, Chatting and stuff.
 | Name        | Type           | What does it do  |
 | ------------- |:-------------:| -------------------------------:|
 | Socketio      | Prod |Realtime data, so that user can chat in realtime and see matches in realtime |
-
-_**Home Screen**_
-![tinder homescreen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder.png?raw=true)
-_**Signup/Login**_
-![Tinder signup/login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder2.png?raw=true)
