@@ -1,6 +1,18 @@
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
-
 In the first week i did some research for how other websites did their signup/login pages. 
+
+## Table of contents
+* [Research](#research)
+  * [Tinder](#tinder)
+  * [Lexa](#lexa)
+  * [Relatieplanet)(#relatieplanet)
+  * [What i have learned after the research)[#what-i-have-learned-after-the-research]
+* [First Drawnings)(#first-drawnings)
+  * [Sitemap](#sitemap)
+  * [Wireflow](#wireflow)
+
+## Research
+Research of exisisting dating websites.
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
 #### Findings of tinder
@@ -13,6 +25,7 @@ _**Home Screen**_
 ![tinder homescreen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder.png?raw=true)
 _**Signup/Login**_
 ![Tinder signup/login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder2.png?raw=true)
+
 ### Lexa
 Lexa also has an popup styled login page. But the Signup was diffrent, in the signup page you sign up by answering questions by this so called coach. When you finish a question you are able go to the next question. I like this way of signing up because it doesnt feel like a chore because it is a washing list of questions.
 #### Findings of Lexa
@@ -27,6 +40,7 @@ _**Login Screen**_
 ![Login](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa2.png?raw=true)
 _**Sign up with progression bar**_
 ![Sign up](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/lexa3.png?raw=true)
+
 ### Relatieplanet
 On the website of Relatieplanet you have multiple buttons and call to action where you can either signup or login. On the home page you have a small card which asks you immediatly for your preference in a partner. Like gender and age. In the top navigation you have an button with loggin and and signup up. 
 When you click on login you got a screen with a login and a signup form. When you only click on the signup button you land on a mainly signup page.
