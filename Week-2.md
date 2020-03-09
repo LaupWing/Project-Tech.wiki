@@ -84,3 +84,6 @@ These technologies are use mainly for the Mathing, Chatting and stuff.
 | Name        | Type           | What does it do  |
 | ------------- |:-------------:| -------------------------------:|
 | Socketio      | Prod |Realtime data, so that user can chat in realtime and see matches in realtime |
+
+## Linters
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SydnKbGc7W8/0.jpg)](https://www.youtube.com/watch?v=SydnKbGc7W8)
