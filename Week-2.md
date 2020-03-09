@@ -46,6 +46,12 @@ In the signup page the input fields for signing up is devided in multiple parts.
 3. Profile Image(image)
 4. Preference (minAge, maxAge) in partner
 
+During signup the user can see his/her progress in signing up by looking at the number at the top and the progress indicator on the bottom. 
+
+**Note: the following is still under construction**
+
+If one field is completely done the hearht will be filly visible
+if one of the field is filled in incorrectly it will have a red-ish color
 ![login ux](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/signup.png?raw=true)
 
 ### Tinder
