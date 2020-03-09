@@ -7,8 +7,7 @@ In week 2 i have made decisions which technologies i will use and the design u w
   * [Color research](#color-research)
   * [Ux](#ux)
 * [Live Review](#live-review)
-  * [Sitemap](#sitemap)
-  * [Wireflow](#wireflow)
+* [Technology Stack](#technology-stack)
 
 ## Design
 During the creation of my design i had the following guidelines in mind:
@@ -52,9 +51,38 @@ During signup the user can see his/her progress in signing up by looking at the 
 * If one of the field is filled in incorrectly it will have a red-ish color
 ![login ux](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/signup.png?raw=true)
 
-### Live Review
+## Live Review
 **Note:** There are still some things missing in the static prototype like: Progresbar on the bottom, and login page(login page was quite basic so i left that out)
+
 [Click here to see the static prototype of this project](https://laupwing.github.io/Static-Dating-Site/)
+
+## Technology Stack
+Because of my prior knowledge of node i didnt had to make a lot of research for the libaries i need for this project. 
+I have splite the technolgies in two parts:
+* **Must have:** Mainly the signup and login
+* **Should Have:** This is used for the chat and matching (if i got more time i will add this besides my main goals)
+### Must Have (part)
+These technologies are use mainly for the Signup and Login Page
+| Name        | Type           | What does it do  |
+| ------------- |:-------------:| -------------------------------:|
+| Nodemon      | Dev |For hot reloading it saves time to automatically see changes |
+| env-cmd      | Dev |Loading my .env files so i can use them during development |
+| Bcrypt      | Prod      | Saving the user valuable information encrypted |
+| JWT | Prod      | Making tokens to confirm the user. User can use this token to login |
+| Express | Prod    | Server where my apps run on |
+| BodyParser | Prod    | Parsing the info that the user has sended via the signup |
+| Mongoose | Prod    | Library for using mongodb to save users |
+| Multer | Prod    | Loading user files (mainly for images) |
+| Validator | Prod    | Validate diffrent kinds of data types |
+| form-data | Prod    | Express cant use formdata so i need this package to parse it for me |
+| jsonwebtoken | Prod    | generate token for user login |
+| pug | Prod    | templating engine, for generating html pages from the server |
+| node-fetch | Prod    | So i can use fetch syntax for node |
+### Should Have (part, extra stuff)
+These technologies are use mainly for the Mathing, Chatting and stuff.
+| Name        | Type           | What does it do  |
+| ------------- |:-------------:| -------------------------------:|
+| Socketio      | Prod |Realtime data, so that user can chat in realtime and see matches in realtime |
 
 _**Home Screen**_
 ![tinder homescreen](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/tinder.png?raw=true)
