@@ -18,8 +18,12 @@ During the creation of my design i had the following guidelines in mind:
 * Divide signup in multiple steps
 * A Clear indication where the user is in the signup
 ### Color research
+The first thing i did was googling images of bright colors and dating colors. What i found out after that was that the colors that were mainly used are an combination of colors aka gradients. Especially the colors that Instagram uses. So i have used the colors of Instagram as my primary color scheme
+_**Gradient**_
+![insta gradient](https://i.pinimg.com/originals/a3/1e/47/a31e470fc1911b2d1c4e683155216716.png)
+_**Colors**_
+![colors](https://cdn.dribbble.com/users/240329/screenshots/2732464/attachments/554108/instagram-color-palette.jpg)
 
-I have chosen for the colors
 ### Tinder
 Tinder has its signup and login both on their homepage located. If a user clicks on either login or signup a pops appears with the options to login/signup. This popup looks identical between the two scenarios.
 #### Findings of tinder
