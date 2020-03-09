@@ -10,6 +10,7 @@ In week 2 i have made decisions which technologies i will use and the design u w
 * [Technology Stack](#technology-stack)
   * [Must Have](#must-have)
   * [Should Have](#should-have)
+* [Linters](#linters)
 ## Design
 During the creation of my design i had the following guidelines in mind:
 * Bright Colors
@@ -86,4 +87,11 @@ These technologies are use mainly for the Mathing, Chatting and stuff.
 | Socketio      | Prod |Realtime data, so that user can chat in realtime and see matches in realtime |
 
 ## Linters
+The choise for Linters is all desribed in the video below (by Brad Traversy).
+The linters/formatters used in this tutorial is the one i will also use.
+
+These are:
+* Prettier (extension)
+* Eslint 
+* Airbnb style guide  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SydnKbGc7W8/0.jpg)](https://www.youtube.com/watch?v=SydnKbGc7W8)
