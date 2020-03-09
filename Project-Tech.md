@@ -9,4 +9,5 @@ For this project i have chosen the following Job Story:
 So my main focus of the dating website is the signing up and login page. If i got more time and/or motivation left to make something extra i will also make the matching and chat functional.
 
 **Must Have:** Signup and Login
+
 **Should Have(would be nice):** Chat and matching
