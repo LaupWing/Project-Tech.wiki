@@ -1,6 +1,6 @@
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
 
-In week 2 i have made decisions which technologies i will use and the design u will use for the final product.
+During this week I have mainly worked on perfecting the login/signup part. I have already set up the backend for loggin in and signing out (it even spaces it on the backend). I got some feedback from my fellow classmates and thats what I have worked on this week.
 
 ## Table of contents
 * [Design](#design)
@@ -11,7 +11,7 @@ In week 2 i have made decisions which technologies i will use and the design u w
   * [Must Have](#must-have)
   * [Should Have](#should-have)
 * [Linters](#linters)
-## Design
+## Feedback
 During the creation of my design i had the following guidelines in mind:
 * Bright Colors
 * Divide signup in multiple steps
