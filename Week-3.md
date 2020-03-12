@@ -42,3 +42,9 @@ I have added a red color indication when the user have filled in something wrong
 
 ### Font size to small
 Increased font size... 
+
+## Repsonsiveness
+Because I had more time on my hands I spend also a big chunk of time during this week making the website responsive. I went from Desktop to Mobiel version. (sorry Janno, you were right this was a real pain in the ass)
+![header](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/header.png?raw=true)
+### ProgressBar
+The real struggle when making it from deskop to mobile responsive was the progressbar. The reason why is because that the progressbar was way to big and to much information to fit it on a mobile screen. So I had to make the progressbar a significant amount smaller. Therefore I also needed to changed some functional (javascript part) to work with this small progressbar.
