@@ -6,6 +6,7 @@ During this week I have mainly worked on perfecting the login/signup part. I hav
 * [Feedback](#feedback)
   * [Positive Points](#positive-points)
   * [Negative points (feedback)](#negative-points-feedback)
+* [Taking the feedback and improving it](#taking-the-feedback-and-improving-it)
 
 ## Feedback
 ### Positive Points
@@ -19,3 +20,14 @@ During this week I have mainly worked on perfecting the login/signup part. I hav
 * Not clear which part he or she is... (not agreed with this one tho)
 
 ## Taking the feedback and improving it
+### Not clear when you can submit
+In order to fix this problem I have made a indicator below the signing up part. If all the hearths/indicator are dyed green you can submit your info.
+
+**_Just progressbar_**
+![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress1.png?raw=true)
+
+**_Progressbar: Something went wrong_**
+![Progress2](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress_faulty.png?raw=true)
+
+**_Progressbar: Everything is finished_**
+![Progress3](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress_finish.png?raw=true)
