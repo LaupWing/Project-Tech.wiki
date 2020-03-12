@@ -37,3 +37,6 @@ I have added a red color indication when the user have filled in something wrong
 
 **_Progressbar: Click to see more info_**
 ![Progress4](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_more_info.gif?raw=true)
+
+### Font size to small
+Increased font size... 
