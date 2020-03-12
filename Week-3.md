@@ -7,7 +7,7 @@ During this week I have mainly worked on perfecting the login/signup part. I hav
   * [Positive Points](#positive-points)
   * [Negative points (feedback)](#negative-points-feedback)
 * [Taking the feedback and improving it](#taking-the-feedback-and-improving-it)
-
+  * [No feedback when wrong](#no-feedback-when-wrong)
 ## Feedback
 ### Positive Points
 * Colors were nice and gives a dating vibe off
@@ -26,8 +26,14 @@ In order to fix this problem I have made a indicator below the signing up part. 
 **_Just progressbar_**
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress1.png?raw=true)
 
-**_Progressbar: Something went wrong_**
-![Progress2](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress_faulty.png?raw=true)
+**_Progressbar: Everything is finished_**
+![Progress3](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress_finish.png?raw=true)
+
+### No feedback when wrong
+I have added a red color indication when the user have filled in something wrong like password and confirm password are not equal. The user have the option to click on it to see more detail why it went wrong in order to help the user to correct it.
 
 **_Progressbar: Everything is finished_**
 ![Progress3](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress_finish.png?raw=true)
+
+**_Progressbar: Click to see more info_**
+![Progress4](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_more_info.gif?raw=true)
