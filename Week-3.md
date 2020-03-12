@@ -7,7 +7,9 @@ During this week I have mainly worked on perfecting the login/signup part. I hav
   * [Positive Points](#positive-points)
   * [Negative points (feedback)](#negative-points-feedback)
 * [Taking the feedback and improving it](#taking-the-feedback-and-improving-it)
+  * [Not clear when you can submit](#not-clear-when-you-can-submit)
   * [No feedback when wrong](#no-feedback-when-wrong)
+  * [Font size to small](#font-size-to-small)
 ## Feedback
 ### Positive Points
 * Colors were nice and gives a dating vibe off
