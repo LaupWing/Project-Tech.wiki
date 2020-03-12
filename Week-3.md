@@ -50,5 +50,8 @@ Because I had more time on my hands I spend also a big chunk of time during this
 The real struggle when making it from deskop to mobile responsive was the progressbar. The reason why is because that the progressbar was way to big and to much information to fit it on a mobile screen. So I had to make the progressbar a significant amount smaller. Therefore I also needed to changed some functional (javascript part) to work with this small progressbar.
 
 As you can see the progress bar on the mobile version got less information than the destkop version. But the functional stayed the same. The indicator still turns red and the user can click on the indicator to see more information
+**_Progressbar Desktop_**
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress1.png?raw=true)
+
+**_Progressbar Mobile_**
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/mobile_progressbar.png?raw=true)
