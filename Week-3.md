@@ -88,7 +88,9 @@ These technologies are use mainly for the Mathing, Chatting and stuff.
 
 ## Linters
 The choise for Linters is all desribed in the video below (by Brad Traversy).
-The linters/formatters used in this tutorial is the one i will also use.
+The linters/formatters used in this tutorial is the one i would use IF I WANTED.
+
+I have chosen not to use a eslint or airnbn style guide personnaly, thats because i have my own way of code styling principles. This applies only to the individual part of this project. For the group project i will use the code styling setup below (also watch the youtube video for more explaination)
 
 These are:
 * Prettier (extension)
