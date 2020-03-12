@@ -55,4 +55,5 @@ As you can see the progress bar on the mobile version got less information than 
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/signup_progress1.png?raw=true)
 
 **_Progressbar Mobile_**
+
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/mobile_progressbar.png?raw=true)
