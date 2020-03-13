@@ -64,3 +64,23 @@ These are:
 **_live server_**
 
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/live_server.png?raw=true)
+
+## List of Requirements
+My main focus for this project is the signup and login process. But due more time on my hands and prior knowledge i have dedicated myself to making a fully fledge application. But ofcourse is the signup/login my main focus.
+### Signup/Login (Must have)
+* Signup proces in steps
+* Signup warnings
+* Signup indicator
+* Keep user logged in when he/she has already logged in before (jwt)
+
+### Chat (Should have)
+* Realtime chatting
+* Time indication
+* Empty chat still saved (when someone opens a chat but not say anything #creepers)
+* Sort message on time
+* List of all messages
+
+### Matching (Should have)
+* Matching the right person according to preference
+* List of all matches
+* Popup when it is a match
