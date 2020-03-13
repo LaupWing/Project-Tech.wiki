@@ -2,6 +2,7 @@ Everything related to frontend can be found here in this wiki. I have not follow
 
 ## Table of contents
 Each section has an explaination of what it means and an example how i have implemented in my code. 
+
 **Note: I have not used the code of my main app only the signup and login part**
 * [Linting](#linting)
 * [Extensions](#extensions)
