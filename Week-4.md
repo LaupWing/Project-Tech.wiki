@@ -37,6 +37,16 @@ io.sockets.once('connection', async (socket)=>{
         socket.on('disconnect',     ()=>{
             deleteUser(socket)
         })
+}
 ```
+I have done research and there isnt any linting setup that will work with this kind of code styling.
+But I had to choose a Linting setup I would use the one that Brad Traversy recommends.
+
+This includes:
+* Prettier
+* Airbnb (eslint) setup
+
+Click the image below to see his video
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SydnKbGc7W8/0.jpg)](https://www.youtube.com/watch?v=SydnKbGc7W8)
 
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/mobile_progressbar.png?raw=true)
