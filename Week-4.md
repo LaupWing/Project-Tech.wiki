@@ -6,7 +6,7 @@ In week 4 we had to research for linting and editor extensions and applying the 
 * [Linting](#linting)
 * [Extensions](#extensions)
 * [List of Requirements](#list-of-requirements)
-  * [Signup/Login (Must have)](#signup-login-must-have)
+  * [Signup/Login (Must have)](#signuplogin-must-have)
   * [Chat (Should have)](#chat-should-have)
   * [Matching (Should have)](#matching-should-have)
 
