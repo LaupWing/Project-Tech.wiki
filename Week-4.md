@@ -79,8 +79,10 @@ My main focus for this project is the signup and login process. But due more tim
 * Empty chat still saved (when someone opens a chat but not say anything #creepers)
 * Sort message on time
 * List of all messages
+* Total unread messages
 
 ### Matching (Should have)
 * Matching the right person according to preference
 * List of all matches
 * Popup when it is a match
+* Total unopened matches
