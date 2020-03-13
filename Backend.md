@@ -36,7 +36,7 @@ These technologies are use mainly for the Signup and Login Page
 | JWT | Prod      | Making tokens to confirm the user. User can use this token to login |
 | Express | Prod    | Server where my apps run on |
 | BodyParser | Prod    | Parsing the info that the user has sended via the signup |
-| Mongoose | Prod    | Library for using mongodb to save users |
+| Mongoose | Prod    | Library for using mongodb to save users and making models/schemas|
 | Multer | Prod    | Loading user files (mainly for images) |
 | Validator | Prod    | Validate diffrent kinds of data types |
 | form-data | Prod    | Express cant use formdata so i need this package to parse it for me |
