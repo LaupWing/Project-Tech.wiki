@@ -13,3 +13,10 @@ So my main focus of the dating website is the signing up and login page. If i go
 **Should Have(would be nice):** Chat and matching
 
 So in my documation of each week you can mainly find documentation of the process of making the Signup and Login page, but there is an possiblity that i also document the matching and chat process (if i got the time for it)
+
+## Table of contents
+* Log
+  * [Week 1](#https://github.com/LaupWing/Project-Tech/wiki/Week-1)
+  * [Week 2](#https://github.com/LaupWing/Project-Tech/wiki/Week-2)
+  * [Week 3](#https://github.com/LaupWing/Project-Tech/wiki/Week-3)
+  * [Week 4](#https://github.com/LaupWing/Project-Tech/wiki/Week-4)
