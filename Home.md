@@ -19,7 +19,7 @@ The log is mainly for the Project itself. The logs for Frontend can be found in 
 * [Dating App](https://github.com/LaupWing/Project-Tech/blob/master/README.md)
 * [Backend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
 * [Frontend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
-* Log
+* Project Log
   * [Week 1](https://github.com/LaupWing/Project-Tech/wiki/Week-1)
   * [Week 2](https://github.com/LaupWing/Project-Tech/wiki/Week-2)
   * [Week 3](https://github.com/LaupWing/Project-Tech/wiki/Week-3)
