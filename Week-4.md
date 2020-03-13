@@ -1,0 +1,42 @@
+> When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
+
+In week 4 we had to research for linting and editor extensions and applying the MoSCoW method on our job story.
+
+## Table of contents
+* [Feedback](#feedback)
+  * [Positive Points](#positive-points)
+  * [Negative points (feedback)](#negative-points-feedback)
+* [Taking the feedback and improving it](#taking-the-feedback-and-improving-it)
+  * [Not clear when you can submit](#not-clear-when-you-can-submit)
+  * [No feedback when wrong](#no-feedback-when-wrong)
+  * [Font size to small](#font-size-to-small)
+
+## Linting
+I have already done some research for what kind of linting i would use. But I have made the choise not to use some linting program, because I have my own way of writing code which works very well for me. I have some weird spaces in my code to make it look clean and less headache for me (see code below).
+```js
+io.sockets.once('connection', async (socket)=>{
+        console.log(socket.id, '----------connected')
+        
+        await setActiveUser(socket, req)
+        await sendMatches(socket, req)
+        await getMatch(socket)
+        await initializeMessages(socket, req)
+        
+        // !!!!!!!!!!!!!!! Need realtime update to
+        // ---Matches---
+        socket.on('show detail',    (id)=>     getUserDetail(id, socket, req))
+
+        socket.on('denied match',   ()=>       deniedMatch(socket, req))
+        socket.on('accepted match', ()=>       acceptedMatch(socket, req))
+        
+        // ---Messages---
+        socket.on('check messages', (id)=>     checkMessages(id, socket, req))
+        socket.on('open chat',      (chatId)=> openChat(chatId, socket, req))
+        socket.on('send message',   (msgObj)=> saveMsg(msgObj, socket, req, io))
+
+        socket.on('disconnect',     ()=>{
+            deleteUser(socket)
+        })
+```
+
+![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/mobile_progressbar.png?raw=true)
