@@ -15,6 +15,7 @@ So my main focus of the dating website is the signing up and login page. If i go
 So in my documation of each week you can mainly find documentation of the process of making the Signup and Login page, but there is an possiblity that i also document the matching and chat process (if i got the time for it)
 
 ## Table of contents
+The log is mainly for the Project itself. The logs for Frontend can be found in the frontend wiki (click below) and if you want more technical backend information click on backend.
 * [Dating App](https://github.com/LaupWing/Project-Tech/blob/master/README.md)
 * [Backend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
 * [Frontend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
