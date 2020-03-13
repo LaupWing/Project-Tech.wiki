@@ -4,6 +4,8 @@ In week 4 we had to research for linting and editor extensions and applying the 
 
 ## Table of contents
 * [Linting](#linting)
+  * [My code style](#my-code-style)
+  * [If i have to](#if-i-have-to)
 * [Extensions](#extensions)
 * [List of Requirements](#list-of-requirements)
   * [Signup/Login (Must have)](#signuplogin-must-have)
@@ -42,6 +44,8 @@ io.sockets.once('connection', async (socket)=>{
 I have some principles i follow in order to read my code easily.
 * cluster all functional in one location (for example all socket listeners on one place)
 * assigning variables are on the same x as (see below). I have done this because it makes it easier for me to read my own code.
+* Only single quotes
+* No ; at the end of each code line
 ```js
 const matches     = new Matching(socket)
 const matchesList = new MatchesList((e)=>{
@@ -53,6 +57,7 @@ const messages    = new Messages(socket, chat, mobile)
 const details     = new Details(socket)
 ```
 
+### If i have to
 I have done research and there isnt any linting setup that will work with this kind of code styling.
 But I had to choose a Linting setup I would use the one that Brad Traversy recommends.
 
