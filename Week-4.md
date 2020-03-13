@@ -38,6 +38,21 @@ io.sockets.once('connection', async (socket)=>{
         })
 }
 ```
+### My code style
+I have some principles i follow in order to read my code easily.
+* cluster all functional in one location (for example all socket listeners on one place)
+* assigning variables are on the same x as (see below). I have done this because it makes it easier for me to read my own code.
+```js
+const matches     = new Matching(socket)
+const matchesList = new MatchesList((e)=>{
+    deleteActives()
+    socket.emit('show detail', e.target.id)
+}, mobile)
+const chat        = new Chat(socket)
+const messages    = new Messages(socket, chat, mobile)
+const details     = new Details(socket)
+```
+
 I have done research and there isnt any linting setup that will work with this kind of code styling.
 But I had to choose a Linting setup I would use the one that Brad Traversy recommends.
 
