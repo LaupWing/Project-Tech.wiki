@@ -4,6 +4,13 @@ Everything related to frontend can be found here in this wiki. I have not follow
 Each section has an explaination of what it means and an example how i have implemented in my code. 
 
 **Note: I have not used the code of my main app only the signup and login part**
-* [Linting](#linting)
-* [Extensions](#extensions)
-* [List of Requirements](#list-of-requirements)
+* [Higher Order Functions](#higher-order-functions)
+
+## Higher Order Functions
+Functions that either return a function or takes a function as an argument. There are a number of build in hof in javascript and below you can find a few which i have used in my clientside code of my dating app.
+### Map
+### Sort
+### Filter
+### Find
+### Every
+### Some
