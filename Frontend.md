@@ -1,1 +1,1 @@
-Frotnend
+Everything related to frontend can be found here in this wiki. I have not followed the weekly schedule for this subjectg (im sorry Janno), but I have tried my best to cover all the necessary requirements for this subject. So I have not ordered my wiki by week but just documented them all in this one wiki. You can navigate to the desired section by using the table of contents below.
