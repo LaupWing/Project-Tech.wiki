@@ -15,8 +15,11 @@ So my main focus of the dating website is the signing up and login page. If i go
 So in my documation of each week you can mainly find documentation of the process of making the Signup and Login page, but there is an possiblity that i also document the matching and chat process (if i got the time for it)
 
 ## Table of contents
+* [Dating App](https://github.com/LaupWing/Project-Tech/blob/master/README.md)
+* [Backend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
+* [Frontend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
 * Log
-  * [Week 1](#https://github.com/LaupWing/Project-Tech/wiki/Week-1)
-  * [Week 2](#https://github.com/LaupWing/Project-Tech/wiki/Week-2)
-  * [Week 3](#https://github.com/LaupWing/Project-Tech/wiki/Week-3)
-  * [Week 4](#https://github.com/LaupWing/Project-Tech/wiki/Week-4)
+  * [Week 1](https://github.com/LaupWing/Project-Tech/wiki/Week-1)
+  * [Week 2](https://github.com/LaupWing/Project-Tech/wiki/Week-2)
+  * [Week 3](https://github.com/LaupWing/Project-Tech/wiki/Week-3)
+  * [Week 4](https://github.com/LaupWing/Project-Tech/wiki/Week-4)
