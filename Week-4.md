@@ -59,4 +59,8 @@ These are:
 
 **_vs code icons_**
 
-![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/mobile_progressbar.png?raw=true)
+![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/icons_extension.png?raw=true)
+
+**_live server_**
+
+![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/WikiImages/live_server.png?raw=true)
