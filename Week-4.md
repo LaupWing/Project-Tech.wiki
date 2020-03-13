@@ -49,4 +49,14 @@ This includes:
 Click the image below to see his video
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SydnKbGc7W8/0.jpg)](https://www.youtube.com/watch?v=SydnKbGc7W8)
 
+## Extensions
+I have already installed a number of extensions in the past that i still use till this day.
+These are:
+* Python (debugging python)
+* Vetur, Vue 2 Snippets (Vue tooling)
+* Live server (build in server for vs code to view your site, aka hot reload)
+* vscode icons (pretty icons)
+
+**_vs code icons_**
+
 ![Progress1](https://github.com/LaupWing/Project-Tech/blob/master/READMEImages/mobile_progressbar.png?raw=true)
