@@ -194,7 +194,7 @@ All the files below can be find in the `App` directory. Here are all the files r
 * 📁**public:** The clientside code (I wont explaint it futher in this document, see frontend)
 * 📁**routes:** Routes that will be used in the express server
   * 📁**app:** Files that app.js file uses
-    *📁**utils:** Some utility functions that some routes files uses
-    *📄**app.js** Main interface. Mainly used for chatting and chatting. Its only accesible when user is logged in
-    *📄**auth.js** Login and signup routes 
-*📄**index.js** Main entry point for the app. Here lives the initialization of the express server. 
+    * 📁**utils:** Some utility functions that some routes files uses
+    * 📄**app.js** Main interface. Mainly used for chatting and chatting. Its only accesible when user is logged in
+    * 📄**auth.js** Login and signup routes 
+* 📄**index.js** Main entry point for the app. Here lives the initialization of the express server. 
