@@ -210,6 +210,7 @@ I will not explain all my backend code for this project, because it will otherwi
 
 I have only used JWT once before and this was a great opportunity to practice it. I used JWT to save uses for login purposes. The user that has logged in can go the website for a week long without loggin in back again. This is done with the help of cookies and JWT. 
 
+#### JWT
 Every user model instance has an `generateAuthToken()` method can be activated to create an token. The method creates an token by using the user._id (id from mongodb) and a JWT_SECRET which lives in the `.env` file. This function automatically adds the token to the users `tokens` property and updates the user in the databse (`user.save()`). And finally this function returns the token. 
 This token is 7 days valid.
 
@@ -243,4 +244,46 @@ res.cookie('dating_token',token,{
    httpOnly:true,
    maxAge: (24*7) * 60 * 60 * 1000 // 7 days in miliseconds because it is in miliseconds
 })
+```
+#### Middleware
+Before the user can acces the homepage he/she has to be logged in in prior sessions. This is checked by using the cookie which has been set after the user logged in or signed up.  
+
+The check is done in the server with middleware. See below.
+
+**📁routes>📄app.js**
+```js
+// line 7
+.get('/',auth, (req,res)=>{
+```
+Before it goes to the part where the page is rendered there is an additional step named the `auth`. This a middleware which checks the `req` object for an cookie.
+
+**📁middleware>📄auth.js**
+```js
+// line 4
+const auth = async (req,res,next)=>{
+    
+    try{
+        const cookie = req.get('cookie')
+        const token = cookie
+            .split(';')
+            .find(c=>c.includes('dating_token='))
+            .trim()
+            .split('dating_token=')
+            .filter(x=>x!=='')[0]
+        const decoded = jwt.verify(token, process.env.JWT_SECRET)
+        const user = await User.findOne({_id: decoded._id, 'tokens.token': token})
+        if(!user){
+            throw new Error()
+        }
+        req.user = user
+        delete req.user.password
+        delete req.user.tokens
+        req.token = token
+        next()
+    }
+    catch(e){
+        res.redirect('/login')
+        // res.render('test')
+    }
+}
 ```
