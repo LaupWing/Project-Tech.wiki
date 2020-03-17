@@ -346,7 +346,7 @@ await initializeMessages(socket, req) // Send all his/her messages
 ```
 #### 5.3.3 Keeping track of users
 When the user connects when entering the website, he/she will be added to a big object which will be held in the server.
-The socket.id will be used as an key in this object. First the function will check if there already is one user with that id otherwise the fucntion will add one on the server with user_ in front of the socket id. The fitlterByNeeds function is a function that will find all the possible matches for this user (see code block below the setActiveUser code block)
+The socket.id will be used as an key in this object. First the function will check if there already is one user with that id otherwise the fucntion will add one on the server with user_ in front of the socket id. The fitlterByNeeds function is a function that will find all the possible matches for this user according to the users his/her preferences (see code block below the setActiveUser code block)
 
 **📁routes>📁app>📄user.js**
 ```js
@@ -385,3 +385,6 @@ module.exports = async (req)=>{
         })
 }
 ```
+
+
+
