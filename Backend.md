@@ -187,6 +187,14 @@ const users = [
 Want to add or remove your own users? Do it in the users variable in the file `createDummyData.js`. To add image to use add it in the images file in the dummyData directory.
 
 ## 4.0 Folder structure (Where can I find what)
+All the files below can be find in the `App` directory. Here are all the files related to the project itself.
 * 📁**db:** The mongoDB connection
 * 📁**middleware:** All the middleware for the routes
-* 📁**public:** All the clientside code (I wont explaint it futher in this document, see frontend)
+* 📁**models:** The mongoose data models used by this project
+* 📁**public:** The clientside code (I wont explaint it futher in this document, see frontend)
+* 📁**routes:** Routes that will be used in the express server
+  * 📁**app:** Files that app.js file uses
+    *📁**utils:** Some utility functions that some routes files uses
+    *📄**app.js** Main interface. Mainly used for chatting and chatting. Its only accesible when user is logged in
+    *📄**auth.js** Login and signup routes 
+*📄**index.js** Main entry point for the app. Here lives the initialization of the express server. 
