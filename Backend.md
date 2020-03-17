@@ -390,6 +390,9 @@ module.exports = async (req)=>{
 * mongoose(models)
 
 #### 5.4.2 User Data
+Most of data of the user is quite self explanatory. The only one standing out are the keys `tokens` and `seen`.
+* **Tokens:** Here are all the tokens stored. Everytime a user logs in a token will be added. If a user logs out this token will be removed. There are only more than one token if the user logs in on another device or other browser.
+* **seen:** Here are all the users stored that the user has swiped yes or no; the users that this user has "seen". This list is used to determine which users to show to this particular user by filtering out the user he already has seen.  
 ```js
 // Sample data
 {
