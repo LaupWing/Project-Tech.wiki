@@ -361,8 +361,10 @@ const setActiveUser=  async(socket, req)=>{
         }
     }
 }
-**📁routes>📁utils>📄filterByNeeds.js**
 ```
+
+**📁routes>📁utils>📄filterByNeeds.js**
+```js
 module.exports = async (req)=>{
     const dbFiltered = req.session.user.gender_preference === 'both' 
         ?   await User.find({})
