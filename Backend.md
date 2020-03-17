@@ -385,6 +385,51 @@ module.exports = async (req)=>{
         })
 }
 ```
+### 5.4 Data Structure 
+#### 5.4.1 Packages used:
+* mongoose(models)
+
+#### 5.4.2 User Data
+```js
+// Sample data
+{
+    "_id" : ObjectId("5e6f62801150f52ef896636e"),
+    "email" : "gerard@hotmail.com",
+    "password" : "$2b$08$RzhxIi2f4K/NGw97jKets.GRNW/IKCEsrdyGxytOmvW9tJKADiLGK",
+    "age" : 30,
+    "minAge" : 25,
+    "maxAge" : 50,
+    "name" : "Gerard",
+    "gender" : "male",
+    "gender_preference" : "female",
+    "images" : [ 
+        {
+            "url" : "https://i.imgur.com/yy5RlnQ.jpg",
+            "mainPicture" : true
+        }
+    ],
+    "tokens" : [ 
+        {
+            "_id" : ObjectId("5e7106fbc471d717e4aec60c"),
+            "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1ZTZmNjI4MDExNTBmNTJlZjg5NjYzNmUiLCJpYXQiOjE1ODQ0NjU2NTksImV4cCI6MTU4NTA3MDQ1OX0.dqNi9fDFSd4tiGH97DGC-tzDaCTLKdkJx69VjL3Gogk"
+        }
+    ],
+    "seen" : [ 
+        {
+            "clicked" : true,
+            "userId" : ObjectId("5e6f62801150f52ef896636f"),
+            "status" : "accepted"
+        }
+    ],
+    "deniedList" : [],
+    "acceptedList" : [ 
+        {
+            "userId" : ObjectId("5e6f62801150f52ef896636f")
+        }
+    ],
+    "__v" : 31
+}
+```
 
 
 
