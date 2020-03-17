@@ -204,13 +204,13 @@ I will not explain all my backend code for this project, because it will otherwi
 
 ### 5.1  JWT & Middleware
 
-#### 5.2 Packages used:
+#### 5.1.1 Packages used:
 * jsonwebtoken
 * mongoose
 
 I have only used JWT once before and this was a great opportunity to practice it. I used JWT to save uses for login purposes. The user that has logged in can go the website for a week long without loggin in back again. This is done with the help of cookies and JWT. 
 
-#### JWT
+#### 5.1.2 JWT
 Every user model instance has an `generateAuthToken()` method can be activated to create an token. The method creates an token by using the user._id (id from mongodb) and a JWT_SECRET which lives in the `.env` file. This function automatically adds the token to the users `tokens` property and updates the user in the databse (`user.save()`). And finally this function returns the token. 
 This token is 7 days valid.
 
@@ -245,7 +245,7 @@ res.cookie('dating_token',token,{
    maxAge: (24*7) * 60 * 60 * 1000 // 7 days in miliseconds because it is in miliseconds
 })
 ```
-#### Middleware
+#### 5.1.3 Middleware
 Before the user can acces the homepage he/she has to be logged in in prior sessions. This is checked by using the cookie which has been set after the user logged in or signed up.  
 
 The check is done in the server with middleware. See below.
@@ -288,3 +288,47 @@ const auth = async (req,res,next)=>{
     }
 }
 ```
+### 5.2  Image solution
+
+#### 5.2.1 Packages used:
+* form-data
+* node-fetch
+
+### 5.3 Saving users on server (realtime purposes)
+#### 5.3.1 Packages used:
+* socketio
+* mongoose
+
+#### 5.3.2 Sockets
+I have an dedicated file where i load in all the socket related functional. 
+```js
+exports.sockets = (req,res)=>{
+    const io = req.app.get('socketio')
+    io.sockets.once('connection', async (socket)=>{
+        console.log(socket.id, '----------connected')
+        
+        await setActiveUser(socket, req)
+        await sendMatches(socket, req)
+        await getMatch(socket)
+        await initializeMessages(socket, req)
+        
+        // !!!!!!!!!!!!!!! Need realtime update to
+        // ---Matches---
+        socket.on('show detail',     (id)=>     getUserDetail(id, socket, req))
+
+        socket.on('denied match',    ()=>       deniedMatch(socket, req))
+        socket.on('accepted match',  ()=>       acceptedMatch(socket, req, io))
+        socket.on('get all matches', ()=>       sendMatches(socket, req))
+        
+        // ---Messages---
+        socket.on('check messages',  (id)=>     checkMessages(id, socket, req))
+        socket.on('open chat',       (chatId)=> openChat(chatId, socket, req))
+        socket.on('send message',    (msgObj)=> saveMsg(msgObj, socket, req, io))
+
+        socket.on('disconnect',      ()=>{
+            deleteUser(socket)
+        })
+    })
+}
+```
+As you can see once the user has entered the main interface of the website a log has been executed to see which user has been logged in. This happends in the connection part of socketio. Aftere the `console.log` the first thing that happends is the setup. 
