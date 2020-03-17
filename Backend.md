@@ -255,7 +255,7 @@ The check is done in the server with middleware. See below.
 // line 7
 .get('/',auth, (req,res)=>{
 ```
-Before it goes to the part where the page is rendered there is an additional step named the `auth`. This a middleware which checks the `req` object for an cookie.
+Before it goes to the part where the page is rendered there is an additional step named the `auth`. This a middleware which checks the `req` object for an cookie. The `auth` function extracts the token from the cookie which is attached to the `req` object. After that it verifyfies the token with the JWT_SECRET. If all is good the a user will be quered from the database `const user = await User.findOne({_id: decoded._id, 'tokens.token': token})`. The user will be attached to the req object for later use `req.user = user` (**NOTE:** _I also can use sessions here to save the user to req.session, but i totally forgot about sessions_)
 
 **📁middleware>📄auth.js**
 ```js
