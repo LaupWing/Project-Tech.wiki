@@ -200,3 +200,7 @@ All the files below can be find in the `App` directory. Here are all the files r
 * 📄**index.js** Main entry point for the app. Here lives the initialization of the express server.
 
 ## 5.0 Some code explaination 
+I will not explain all my backend code for this project, because it will otherwise cost me alot of time just to document it. So i just documented some parts of the backend code, where I am the most proud of.
+
+### 5.1  JWT
+I have only used JWT once before and this was a great opportunity to practice it. I used JWT to save uses for login purposes. The user that has logged in can go the website for a week long without loggin in back again. This is done with the help of cookies and JWT.
