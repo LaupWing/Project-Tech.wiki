@@ -331,4 +331,10 @@ exports.sockets = (req,res)=>{
     })
 }
 ```
-As you can see once the user has entered the main interface of the website a log has been executed to see which user has been logged in. This happends in the connection part of socketio. Aftere the `console.log` the first thing that happends is the setup. 
+As you can see once the user has entered the main interface of the website a log has been executed to see which user has been logged in. This happends in the connection part of socketio. Aftere the `console.log` the first thing that happends is the setup. The setup are the asynchronous functions see below.
+```js
+await setActiveUser(socket, req)
+await sendMatches(socket, req)
+await getMatch(socket)
+await initializeMessages(socket, req)
+```
