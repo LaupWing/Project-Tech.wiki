@@ -301,7 +301,10 @@ const auth = async (req,res,next)=>{
 
 #### 5.3.2 Sockets
 I have an dedicated file where i load in all the socket related functional. 
+
+**📁routes>📁app>📄socket.js**
 ```js
+// line 19
 exports.sockets = (req,res)=>{
     const io = req.app.get('socketio')
     io.sockets.once('connection', async (socket)=>{
@@ -332,9 +335,51 @@ exports.sockets = (req,res)=>{
 }
 ```
 As you can see once the user has entered the main interface of the website a log has been executed to see which user has been logged in. This happends in the connection part of socketio. Aftere the `console.log` the first thing that happends is the setup. The setup are the asynchronous functions see below.
+
+**📁routes>📁app>📄socket.js**
 ```js
-await setActiveUser(socket, req)
-await sendMatches(socket, req)
-await getMatch(socket)
-await initializeMessages(socket, req)
+// line 24
+await setActiveUser(socket, req) // Set up the user on the server
+await sendMatches(socket, req) // Send all his/her matches
+await getMatch(socket) // Send one matching person
+await initializeMessages(socket, req) // Send all his/her messages
+```
+#### 5.3.3 Keeping track of users
+When the user connects when entering the website, he/she will be added to a big object which will be held in the server.
+The socket.id will be used as an key in this object. First the function will check if there already is one user with that id otherwise the fucntion will add one on the server with user_ in front of the socket id. The fitlterByNeeds function is a function that will find all the possible matches for this user (see code block below the setActiveUser code block)
+
+**📁routes>📁app>📄user.js**
+```js
+const setActiveUser=  async(socket, req)=>{
+    if(!activeUsers[`user_${socket.id}`]){
+        const filterForUser = await filterByNeeds(req)
+        activeUsers[`user_${socket.id}`] ={
+            couldBeAMatch:   filterForUser,
+            currentMatching: null,
+            matchedUsers:    null,
+            userId:          req.session.user._id
+        }
+    }
+}
+```
+**📁routes>📁utils>📄filterByNeeds.js**
+module.exports = async (req)=>{
+    const dbFiltered = req.session.user.gender_preference === 'both' 
+        ?   await User.find({})
+                .where('age').gte(req.session.user.minAge).lte(req.session.user.maxAge)
+                .where('gender_preference').in(['both', req.session.user.gender])
+                .where('minAge').lte(req.session.user.age)
+                .where('maxAge').gte(req.session.user.age)
+        :   await User.find({})
+                .where('gender').equals(req.session.user.gender_preference)
+                .where('gender_preference').in(['both', req.session.user.gender])
+                .where('age').gte(req.session.user.minAge).lte(req.session.user.maxAge)
+                .where('minAge').lte(req.session.user.age)
+                .where('maxAge').gte(req.session.user.age)
+
+    return dbFiltered
+        .filter(user=>{
+            return !req.session.user.seen.some(seen=>seen.userId.equals(user._id)) && !req.session.user._id.equals(user._id)
+        })
+}
 ```
