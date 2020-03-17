@@ -202,5 +202,45 @@ All the files below can be find in the `App` directory. Here are all the files r
 ## 5.0 Some code explaination 
 I will not explain all my backend code for this project, because it will otherwise cost me alot of time just to document it. So i just documented some parts of the backend code, where I am the most proud of.
 
-### 5.1  JWT
-I have only used JWT once before and this was a great opportunity to practice it. I used JWT to save uses for login purposes. The user that has logged in can go the website for a week long without loggin in back again. This is done with the help of cookies and JWT.
+### 5.1  JWT & Middleware
+
+#### 5.2 Packages used:
+* jsonwebtoken
+* mongoose
+
+I have only used JWT once before and this was a great opportunity to practice it. I used JWT to save uses for login purposes. The user that has logged in can go the website for a week long without loggin in back again. This is done with the help of cookies and JWT. 
+
+Every user model instance has an `generateAuthToken()` method can be activated to create an token. The method creates an token by using the user._id (id from mongodb) and a JWT_SECRET which lives in the `.env` file. This function automatically adds the token to the users `tokens` property and updates the user in the databse (`user.save()`). And finally this function returns the token. 
+This token is 7 days valid.
+
+This method will run on 2 occasions. When the user is loggin or after the signup.
+
+**📁models>📄users.js**
+```js
+// line 113
+userSchema.methods.generateAuthToken = async function(){
+    const user = this
+    const token = jwt.sign(
+        {
+            _id:user._id.toString()
+        }, process.env.JWT_SECRET, 
+        {
+            expiresIn: '7 days'
+        })
+    user.tokens = user.tokens.concat({token})
+    user.save()
+    return token
+}
+```
+
+After every generated token, the server will send a cookie that generated token to the client to save it. This cookie is also set to 7 days to expire.
+
+**📁routes>📄auth.js**
+```js
+// line 61
+const token = await user.generateAuthToken()
+res.cookie('dating_token',token,{
+   httpOnly:true,
+   maxAge: (24*7) * 60 * 60 * 1000 // 7 days in miliseconds because it is in miliseconds
+})
+```
