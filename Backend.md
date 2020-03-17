@@ -48,3 +48,139 @@ These technologies are use mainly for the Mathing, Chatting and stuff.
 | Name        | Type           | What does it do  |
 | ------------- |:-------------:| -------------------------------:|
 | Socketio      | Prod |Realtime data, so that user can chat in realtime and see matches in realtime |
+
+## 3.0 How to use
+For an explaination how the 
+### 3.1 Installation
+```
+git clone this repo
+
+npm install 
+
+make your config directory with a .env file with the following: 
+PORT=YOUR_PORT
+MONGODB_URL=YOUR_MONGO_URL
+JWT_SECRET=YOUR_JWT_SECRET
+
+npm run dev
+```
+### 3.2 Making dummy data 
+If you want to make dummy data to populate your database with dummy users. Run the following:
+```
+npm run createDummy
+```
+Your database will be populated with the follwing dummy users:
+```js
+const users = [
+    {
+        image: '1.jpeg',
+        name: 'Gerard',
+        email: 'gerard@hotmail.com',
+        password: 'test123',
+        age: 30,
+        minAge: 25,
+        maxAge: 50,
+        gender: 'male',
+        gender_preference: 'female'
+    },
+    {
+        image: '2.jpg',
+        name: 'Kees',
+        email: 'kees@hotmail.com',
+        password: 'test123',
+        age: 40,
+        minAge: 18,
+        maxAge: 60,
+        gender: 'male',
+        gender_preference: 'female'
+    },
+    {
+        image: '3.jpeg',
+        name: 'Marjolein',
+        email: 'marjolein@hotmail.com',
+        password: 'test123',
+        age: 18,
+        minAge: 18,
+        maxAge: 50,
+        gender: 'female',
+        gender_preference: 'male'
+    },
+    {
+        image: '4.jpg',
+        name: 'Henk',
+        email: 'henk@hotmail.com',
+        password: 'test123',
+        age: 45,
+        minAge: 30,
+        maxAge: 50,
+        gender: 'male',
+        gender_preference: 'both'
+    },
+    {
+        image: '5.jpg',
+        name: 'Thierry',
+        email: 'thierry@hotmail.com',
+        password: 'test123',
+        age: 25,
+        minAge: 18,
+        maxAge: 35,
+        gender: 'male',
+        gender_preference: 'both'
+    },
+    {
+        image: 'johny_bravo.png',
+        name: 'Johny Bravo',
+        email: 'johny@hotmail.com',
+        password: 'test123',
+        age: 22,
+        minAge: 18,
+        maxAge: 40,
+        gender: 'male',
+        gender_preference: 'both'
+    },
+    {
+        image: 'lois.jpg',
+        name:'Lois',
+        email: 'lois@hotmail.com',
+        password: 'test123',
+        age: 38,
+        minAge: 22,
+        maxAge: 55,
+        gender: 'female',
+        gender_preference: 'both'
+    },
+    {
+        image: 'malone.jpg',
+        name:'Toasty Malony',
+        email: 'toasty@hotmail.com',
+        password: 'test123',
+        age: 24,
+        minAge: 18,
+        maxAge: 30,
+        gender: 'male',
+        gender_preference: 'male'
+    },
+    {
+        image: 'marge.jpg',
+        name: 'Marge Simpson',
+        email: 'marge@hotmail.com',
+        password: 'test123',
+        age: 45,
+        minAge: 30,
+        maxAge: 50,
+        gender: 'female',
+        gender_preference: 'male'
+    },
+    {
+        image: 'misty.png',
+        name: 'Misty',
+        email: 'misty@hotmail.com',
+        password: 'test123',
+        age: 18,
+        minAge: 18,
+        maxAge: 50,
+        gender: 'female',
+        gender_preference: 'female'
+    },
+]
+```
