@@ -184,4 +184,8 @@ const users = [
     },
 ]
 ```
-Want to add or remove your own users? Do it in the users variable in the file `createDummyData.js`.
+Want to add or remove your own users? Do it in the users variable in the file `createDummyData.js`. To add image to use add it in the images file in the dummyData directory.
+
+## 4.0 Folder structure (Where can I find what)
+* 📁**db:**The mongoDB connection
+* 📁**middleware:**
