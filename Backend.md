@@ -386,6 +386,7 @@ module.exports = async (req)=>{
 }
 ```
 ### 5.4 Data Structure 
+In my database i have 2 collections: messages, and users. In the users collection i have stored my users and in messages are all the chatrooms stored.
 #### 5.4.1 Packages used:
 * mongoose(models)
 
@@ -434,5 +435,57 @@ Most of data of the user is quite self explanatory. The only one standing out ar
 }
 ```
 
+#### 5.4.2 Message Data
+Every item in this data collection is a chatroom of two users. In chatroom there is always 2 values only the two userId's. These two id's are ofcourse the two users that are chatting with each other, or not! There is a possibily that one user has open a chat but never sended message. These chats will also be saved and only the user that opened the chat and never sended something will see this chat in his chatlist. Thats why there is an `emptyChat` key property. 
 
+In the messages array are the messages send by the users. The message objects are quite basic the only key that is odd is the read key, thats only for an indication if the other user has read this message or not .
+```js
+// Sample Data
+{
+    "_id" : ObjectId("5e7106bcc471d717e4aec60a"),
+    "chatRoom" : [ 
+        ObjectId("5e6f62801150f52ef896636e"), 
+        ObjectId("5e6f62801150f52ef896636f")
+    ],
+    "emptyChat" : [ 
+        {
+            "date" : ISODate("2020-03-17T17:17:43.169Z"),
+            "userId" : ObjectId("5e6f62801150f52ef896636e")
+        }
+    ],
+    "messages" : [ 
+        {
+            "read" : true,
+            "message" : "Heey",
+            "date" : ISODate("2020-03-17T17:19:58.570Z"),
+            "userSended" : ObjectId("5e6f62801150f52ef896636e")
+        }, 
+        {
+            "read" : true,
+            "message" : "Heey",
+            "date" : ISODate("2020-03-17T17:20:06.320Z"),
+            "userSended" : ObjectId("5e6f62801150f52ef896636f")
+        }, 
+        {
+            "read" : true,
+            "message" : "Test",
+            "date" : ISODate("2020-03-17T17:20:08.626Z"),
+            "userSended" : ObjectId("5e6f62801150f52ef896636e")
+        }, 
+        {
+            "read" : true,
+            "message" : "heey",
+            "date" : ISODate("2020-03-17T17:21:03.069Z"),
+            "userSended" : ObjectId("5e6f62801150f52ef896636f")
+        }, 
+        {
+            "read" : true,
+            "message" : "Heey",
+            "date" : ISODate("2020-03-17T17:21:07.096Z"),
+            "userSended" : ObjectId("5e6f62801150f52ef896636e")
+        }
+    ],
+    "__v" : 5
+}
+```
 
