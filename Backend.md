@@ -184,3 +184,4 @@ const users = [
     },
 ]
 ```
+Want to add or remove your own users? Do it in the users variable in the file `createDummyData.js`.
