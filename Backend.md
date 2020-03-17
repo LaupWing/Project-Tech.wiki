@@ -293,7 +293,26 @@ const auth = async (req,res,next)=>{
 #### 5.2.1 Packages used:
 * form-data
 * node-fetch
+```js
+const imgurBase64Upload = async(base64)=>{
+    const url      = 'https://api.imgur.com/3/image'
+    const form     = new FormData()
+    const cliendId = '8a49497fbb1b7c4'
+    form.append('image', base64)
+    const options = {
+        method: 'POST',
+        body: form,
+        headers:{
+            Authorization: `Client-ID ${cliendId}`
+        }
+    }
+    const res   = await fetch(url,options)
+    const json  = await res.json()
+    return json.data.link
+}
 
+module.exports = imgurBase64Upload
+```
 ### 5.3 Saving users on server (realtime purposes)
 #### 5.3.1 Packages used:
 * socketio
@@ -386,9 +405,10 @@ module.exports = async (req)=>{
 }
 ```
 ### 5.4 Data Structure 
-In my database i have 2 collections: messages, and users. In the users collection i have stored my users and in messages are all the chatrooms stored.
 #### 5.4.1 Packages used:
 * mongoose(models)
+
+In my database i have 2 collections: messages, and users. In the users collection i have stored my users and in messages are all the chatrooms stored.
 
 #### 5.4.2 User Data
 Most of data of the user is quite self explanatory. The only one standing out are the keys `tokens` and `seen`.
