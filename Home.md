@@ -17,8 +17,8 @@ So in my documation of each week you can mainly find documentation of the proces
 ## Table of contents
 The log is mainly for the Project itself. The logs for Frontend can be found in the frontend wiki (click below) and if you want more technical backend information click on backend.
 * [Dating App](https://github.com/LaupWing/Project-Tech/blob/master/README.md)
-* [Backend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
-* [Frontend](https://github.com/LaupWing/Project-Tech/blob/master/BACKEND.md)
+* [Backend](https://github.com/LaupWing/Project-Tech/wiki/Backend)
+* [Frontend](https://github.com/LaupWing/Project-Tech/wiki/Frontend)
 * Project Log
   * [Week 1](https://github.com/LaupWing/Project-Tech/wiki/Week-1)
   * [Week 2](https://github.com/LaupWing/Project-Tech/wiki/Week-2)
