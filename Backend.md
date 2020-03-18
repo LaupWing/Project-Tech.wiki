@@ -6,7 +6,7 @@ In this document you can find my code for the subject Backend of Project Tech fo
   * [2.1 Goals](#21-goals)
     * [2.1.1 Must Have](#211-must-have)
     * [2.1.2 Should Have](#212-should-haveextra-stuff)
-  * [2.2 Technologies](#21-technologies)
+  * [2.2 Technologies](#22-technologies)
 * [3.0 How to use](#30-how-to-use)
   * [3.1 Installation](#31-installation)
   * [3.2 Making Dummy Data](#32-making-dummy-data)
@@ -485,7 +485,7 @@ Most of data of the user is quite self explanatory. The only one standing out ar
 }
 ```
 
-#### 5.4.2 Message Data
+#### 5.4.3 Message Data
 Every item in this data collection is a chatroom of two users. In chatroom there is always 2 values only the two userId's. These two id's are ofcourse the two users that are chatting with each other, or not! There is a possibily that one user has open a chat but never sended message. These chats will also be saved and only the user that opened the chat and never sended something will see this chat in his chatlist. Thats why there is an `emptyChat` key property. 
 
 In the messages array are the messages send by the users. The message objects are quite basic the only key that is odd is the read key, thats only for an indication if the other user has read this message or not .
