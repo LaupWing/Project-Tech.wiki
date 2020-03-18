@@ -293,6 +293,9 @@ const auth = async (req,res,next)=>{
 #### 5.2.1 Packages used:
 * form-data
 * node-fetch
+Because saving an image to the database is usually not what you want (it costs alot of data) i outsourced my images to imgur. This may be not the most advanced piece of code but I was partically very proud of this one because it solved a big problem which i was researching for a long time.
+
+
 ```js
 const imgurBase64Upload = async(base64)=>{
     const url      = 'https://api.imgur.com/3/image'
