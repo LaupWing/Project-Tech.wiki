@@ -1,5 +1,31 @@
 In this document you can find my code for the subject Backend of Project Tech for the HVA. 
 
+## Table of contents
+* [1.0 Project Introduction](#10-project-introduction)
+* [2.0 My Job Story](#20-my-job-story)
+ * [2.1 Goals](#21-goals)
+  * [2.1.1 Must Have](#211-must-have)
+  * [2.1.2 Should Have](#212-should-haveextra-stuff)
+ * [2.2 Technologies](#21-technologies)
+* [3.0 How to use](#30-how-to-use)
+ * [3.1 Installation](#31-installation)
+ * [3.2 Making Dummy Data](#32-making-dummy-data)
+* [4.0 Folder structure (Where can I find what)](#40-folder-structure-where-can-i-find-what)
+* [5.0 Some code explaination](#50-some-code-explaination)
+ * [5.1 JWT & Middleware](#51--jwt--middleware)
+  * [5.1.1 Packages used](#511-packages-used)
+  * [5.1.2 JWT](#512-jwt)
+  * [5.1.3 Middleware](#513-middleware)
+ * [5.2 Image Solution](#52-image-solution)
+  * [5.2.1 Packages used](#521-packages-used)
+ * [5.3 Saving users on server (realtime purposes)](#53-saving-users-on-server-realtime-purposes)
+  * [5.3.1 Packages used](#531-packages-used)
+  * [5.3.2 Sockets](#532-sockets)
+  * [5.3.3 Keeping track of users](#533-keeping-track-of-users)
+ * [5.4 Data Structure](#54-data-structure)
+  * [5.4.1 Packages used](#541-packages-used)
+  * [5.4.2 User Data](#542-user-data)
+  * [5.4.3 Message Data](#543-message-data)
 ## 1.0 Project Introduction
 This project is about making a full stack dating app using node. Every student has to choose **one** job story to round out/work on. Eventually all the job stories will be combined to one fully fletched dating app.
 
@@ -293,8 +319,9 @@ const auth = async (req,res,next)=>{
 #### 5.2.1 Packages used:
 * form-data
 * node-fetch
-Because saving an image to the database is usually not what you want (it costs alot of data) i outsourced my images to imgur. This may be not the most advanced piece of code but I was partically very proud of this one because it solved a big problem which i was researching for a long time.
 
+Because saving an image to the database is usually not what you want (it costs alot of data) i outsourced my images to imgur. This may be not the most advanced piece of code but I was partically very proud of this one because it solved a big problem which i was researching for a long time. This function makes a post request to an api. This api needs an base64 encoded images and will return a live link where he image will be hosted. 
+So the only thing i need to save in my own database is that one link.
 
 ```js
 const imgurBase64Upload = async(base64)=>{
