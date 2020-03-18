@@ -3,9 +3,9 @@ In this document you can find my code for the subject Backend of Project Tech fo
 ## Table of contents
 * [1.0 Project Introduction](#10-project-introduction)
 * [2.0 My Job Story](#20-my-job-story)
- * [2.1 Goals](#21-goals)
-  * [2.1.1 Must Have](#211-must-have)
-  * [2.1.2 Should Have](#212-should-haveextra-stuff)
+  * [2.1 Goals](#21-goals)
+    * [2.1.1 Must Have](#211-must-have)
+    * [2.1.2 Should Have](#212-should-haveextra-stuff)
  * [2.2 Technologies](#21-technologies)
 * [3.0 How to use](#30-how-to-use)
  * [3.1 Installation](#31-installation)
