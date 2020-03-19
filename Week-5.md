@@ -12,4 +12,4 @@ When working in teams you often work on your own part of the project. This is po
 ```bash
 git branch myOwnBranch
 git checkout myOwnBranch
-``à
+```
