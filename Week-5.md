@@ -4,7 +4,12 @@ In week 5 I have done some research about inner workings of Github.
 
 ## Table of contents
 * [Branches](#branches)
+  * [Create Branch and Switching](#create-branch-and-switching)
 
-## Linting
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SydnKbGc7W8/0.jpg)](https://www.youtube.com/watch?v=SydnKbGc7W8)
+## Branches
+When working in teams you often work on your own part of the project. This is possible in github with github branches. It is, as the name said, a branch of the main branch (master branch) of the project you are working on. You can make your own changes in this branche without touching the master branch. After you are finished you can make a [pull request]() to merge it into the master branch
+### Create Branch and Switching
+```bash
+git branch myOwnBranch
+git checkout myOwnBranch
+``à
