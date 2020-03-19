@@ -74,7 +74,7 @@ Click the image below to see his video
 ## Extensions
 I have already installed a number of extensions in the past that i still use till this day.
 These are:
-* Python (debugging python)
+* Python (debugging python) _**Why:** For synthax highlighting in my python code._
 * Vetur, Vue 2 Snippets (Vue tooling)
 * Live server (build in server for vs code to view your site, aka hot reload)
 * vscode icons (pretty icons)
