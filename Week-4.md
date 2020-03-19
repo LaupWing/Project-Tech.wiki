@@ -61,6 +61,9 @@ const details     = new Details(socket)
 I have done research and there isnt any linting setup that will work with this kind of code styling.
 But I had to choose a Linting setup I would use the one that Brad Traversy recommends.
 
+#### Why ?
+I am following Brad Traversy for like ages right now and use his coding styling. So it is natural for me to also use his recommandation for Linting, because I am already used to his style of coding and setup.
+
 This includes:
 * Prettier
 * Airbnb (eslint) setup
