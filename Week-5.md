@@ -25,4 +25,6 @@ I have also learned to solve merge conflicts by following the [merge conflicts c
 [Click here](https://github.com/LaupWing/merge-conflicts) to see the finished course 
 
 ## Realtime functional
-To be honest I was already working on the realtime functional for a couple of weeks until now, but during this week i was trying to perfecting it. I wont describe anything about this, because it will take to long to document it. But you can find what the realtime functional is of this application by [clicking on this!](https://github.com/LaupWing/Project-Tech#realtime). Im sorry Janno, I was really tired when writing this so i dont have the energy to also document this part. Plus this realtime fucntional is not the main part of my job story!
+To be honest I was already working on the realtime functional for a couple of weeks until now, but during this week i was trying to perfecting it. I wont describe anything about this, because it will take to long to document it. But you can find what the realtime functional is of this application by [clicking on this!](https://github.com/LaupWing/Project-Tech#realtime). 
+
+Im sorry Janno, I was really tired when writing this so i dont have the energy to also document this part. Plus this realtime fucntional is not the main part of my job story!
