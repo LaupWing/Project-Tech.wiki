@@ -7,6 +7,7 @@ In week 5 I have done some research about inner workings of Github and mainly wo
   * [Create Branch and Switching](#create-branch-and-switching)
 * [Pull Request](#pull-request)
 * [Github Merge conficts](#github-merge-conficts)
+* [Realtime functional](#realtime-functional)
 
 ## Branches
 When working in teams you often work on your own part of the project. This is possible in github with github branches. It is, as the name said, a branch of the main branch (master branch) of the project you are working on. You can make your own changes in this branche without touching the master branch. After you are finished you can make a [pull request]() to merge it into the master branch
