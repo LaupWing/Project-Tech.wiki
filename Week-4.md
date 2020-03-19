@@ -75,9 +75,9 @@ Click the image below to see his video
 I have already installed a number of extensions in the past that i still use till this day.
 These are:
 * Python (debugging python) _**Why:** For synthax highlighting in my python code._
-* Vetur, Vue 2 Snippets (Vue tooling)
-* Live server (build in server for vs code to view your site, aka hot reload)
-* vscode icons (pretty icons)
+* Vetur, Vue 2 Snippets (Vue tooling) _**Why:** For auto generating Vue and debugging vue based websites._
+* Live server (build in server for vs code to view your site, aka hot reload) _**Why:** Automatich server and auto save and update page when you make changes. Very handy!._
+* vscode icons (pretty icons) _**Why:** So I dont have to look at the extension to figure out what kind of file it is. And it looks pretty._
 
 **_vs code icons_**
 
