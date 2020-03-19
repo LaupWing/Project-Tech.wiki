@@ -24,3 +24,4 @@ The log is mainly for the Project itself. The logs for Frontend can be found in 
   * [Week 2](https://github.com/LaupWing/Project-Tech/wiki/Week-2)
   * [Week 3](https://github.com/LaupWing/Project-Tech/wiki/Week-3)
   * [Week 4](https://github.com/LaupWing/Project-Tech/wiki/Week-4)
+  * [Week 5](https://github.com/LaupWing/Project-Tech/wiki/Week-5)
