@@ -13,3 +13,10 @@ When working in teams you often work on your own part of the project. This is po
 git branch myOwnBranch
 git checkout myOwnBranch
 ```
+## Pull Request
+Pull requests are orignally made to discuss the changes you have made to the project. When the owner agrees on the changes he can merge it togheter with the master branch. 
+People also use pull requests to share screenshots ideas or they need advice. So it is also used for disussions.
+
+## Github Merge conficts
+I have also learned to solve merge conflicts by following the [merge conflicts course](https://lab.github.com/githubtraining/managing-merge-conflicts).
+[Click here](https://github.com/LaupWing/merge-conflicts) to see the finished course 
