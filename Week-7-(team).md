@@ -19,3 +19,14 @@ For linting we chose to only use `prettier`. We all downloaded the prettier exte
 }
 
 ```
+
+### es6 and english
+We all agreed to use es6 as a code standard for this project and commits and comments has to be in english.
+
+### Sources Agreements
+* _Prettier · Opinionated Code Formatter. (n.d.). Retrieved March 31, 2020, from https://prettier.io/_
+
+## Github
+
+### Sources Github
+* _The Net Ninja. (2017, June 18). Git & GitHub Tutorial for Beginners #11 - Collaborating on GitHub. Retrieved from https://www.youtube.com/watch?v=MnUd31TvBoU_
