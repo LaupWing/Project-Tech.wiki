@@ -58,3 +58,6 @@ For the topic during this team project i chose:
 MongoDB has a document structure, so it’s really hard to get relations inside mongo.` 
 
 I will use mongoose and its build in virual relation between collections to make some sort of relation.
+
+### Sources Topic
+* _The Complete Node.js Developer Course (3rd Edition). (n.d.). Retrieved March 31, 2020, from https://www.udemy.com/course/the-complete-nodejs-developer-course-2/_
