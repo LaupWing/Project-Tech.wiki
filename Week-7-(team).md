@@ -2,6 +2,17 @@
 
 In this week we had to combine our job stories in 1 complete and fully functional dating app. I have never worked in an team before so i had to learn alot about collbrating with github. So i this week i mainly did some research about collabrating with github and made agreements with my team for the project rules like linting and code style.
 
+## Table of contents
+* [Agreements](#agreements)
+  * [Linting and code style](#linting-and-code-style)
+  * [es6 and english](#es6-and-english)
+  * [Sources Agreements](#sources-agreements)
+* [Github](#github)
+  * [Github Teamwork](#github-teamwork)
+  * [Sources Github](#sources-github)
+* [Feature](#feature)
+* [Topic](#Topic)
+  * [Sources Topic](#sources-topic)
 ## Agreements
 ### Linting and code style
 For linting we chose to only use `prettier`. We all downloaded the prettier extension and we had our own prettier rules file to apply. We all had the option activated that it will lint on every save.
