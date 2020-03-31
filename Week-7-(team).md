@@ -40,3 +40,19 @@ In our team we all work on the github of [kjell](https://github.com/KjellRuiter/
 * _The Net Ninja. (2017, June 18). Git & GitHub Tutorial for Beginners #11 - Collaborating on GitHub. Retrieved from https://www.youtube.com/watch?v=MnUd31TvBoU_
 * _Understanding the GitHub flow · GitHub Guides. (n.d.). Retrieved March 31, 2020, from https://guides.github.com/introduction/flow/_
 * _Team, T. G. T. (2020, February 28). Managing merge conflicts. Retrieved from https://lab.github.com/githubtraining/managing-merge-conflicts_
+
+## Feature
+My initial job story includes making the signing up and login functional. But within this team we already had someone who did the register and login, so i have switched to the matching part for the team project.
+
+So my new feature is:
+
+* Matching user based on the gender
+* Saving Matched User
+* Checking if it is a match
+* Displaying all the matches
+
+## Topic
+For the topic i chose: 
+`
+ Try to implement some sort of relation database in mongdbo
+MongoDB has a document structure, so it’s really hard to get relations inside mongo.` 
