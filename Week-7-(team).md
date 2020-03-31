@@ -27,6 +27,16 @@ We all agreed to use es6 as a code standard for this project and commits and com
 * _Prettier · Opinionated Code Formatter. (n.d.). Retrieved March 31, 2020, from https://prettier.io/_
 
 ## Github
+To make use of collabrators in github i had to learn about branches, pull requests, pull reviews and branch commits.
+I have followed this weeks assignments to learn more about those topics. 
+
+### Github Teamwork
+In our team we all work on the github of [kjell](https://github.com/KjellRuiter/realfacefeature). Within this repo we build all our branches on top of the development branch. So we merge our own branches into this development branch. But before we can merge our branch we need to make a pull requests. This pull requests needs at least 2 reviews before it is able to merge to the development branch.
+
+**_2 reviews at least_**
+![2 reviews](https://github.com/LaupWing/Project-Tech/blob/1cb8156232459b8ddd33bad6f3a22b5b1b4c9e53/WikiImages/2reviews.png?raw=true)
 
 ### Sources Github
 * _The Net Ninja. (2017, June 18). Git & GitHub Tutorial for Beginners #11 - Collaborating on GitHub. Retrieved from https://www.youtube.com/watch?v=MnUd31TvBoU_
+* _Understanding the GitHub flow · GitHub Guides. (n.d.). Retrieved March 31, 2020, from https://guides.github.com/introduction/flow/_
+* _Team, T. G. T. (2020, February 28). Managing merge conflicts. Retrieved from https://lab.github.com/githubtraining/managing-merge-conflicts_
