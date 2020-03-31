@@ -52,7 +52,9 @@ So my new feature is:
 * Displaying all the matches
 
 ## Topic
-For the topic i chose: 
+For the topic during this team project i chose: 
 `
  Try to implement some sort of relation database in mongdbo
 MongoDB has a document structure, so it’s really hard to get relations inside mongo.` 
+
+I will use mongoose and its build in virual relation between collections to make some sort of relation.
